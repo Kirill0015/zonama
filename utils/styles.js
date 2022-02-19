@@ -19,11 +19,9 @@ const useStyles = makeStyles((theme) => ({
   main: {
     minHeight: '80vh',
   },
-  footer: {
-    textAlign: 'center',
-    marginTop: 75,
-    marginBottom: 30,
-  },
+  // footer: {
+  //   textAlign: 'center',
+  // },
   nav: {
     textAlign: 'center',
     marginTop: 10,
